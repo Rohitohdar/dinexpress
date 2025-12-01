@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DineXpress · Smart restaurant bookings</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="home">
+    <header class="navbar">
+      <div class="navbar-brand">
+        <span>DineXpress</span>
+        <span class="badge">Realtime ETA · Dummy payments</span>
+      </div>
+      <div>
+        <span class="badge" data-user-badge>Guest</span>
+        <a href="login.html" class="btn btn-ghost" data-auth-cta>Login</a>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <div>
+          <h1 class="hero-title">Book, pre-order, and track your meal in one flow.</h1>
+          <p class="hero-subtitle">
+            DineXpress lets you pick a restaurant, pre-order dishes, see kitchen & travel
+            ETAs, and pay in full or 50%—all with a dummy-safe payment sandbox.
+          </p>
+          <div class="hero-cta">
+            <a href="login.html" class="btn btn-primary">Login / Sign up</a>
+            <a href="#restaurants" class="btn btn-ghost">Browse restaurants</a>
+          </div>
+        </div>
+        <div class="form-card">
+          <div class="section-title">Live booking flow (demo)</div>
+          <p class="helper-text">
+            1. Sign in · 2. Pick a restaurant · 3. Choose a table & menu item · 4. Confirm dummy
+            payment · 5. See prep & travel ETA.
+          </p>
+        </div>
+      </section>
+
+      <section id="restaurants">
+        <h2 class="section-title">Popular restaurants</h2>
+        <div class="card-grid" data-restaurants-grid>
+          <div class="helper-text">Loading restaurants…</div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

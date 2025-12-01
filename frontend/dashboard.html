@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DineXpress · Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="dashboard">
+    <header class="navbar">
+      <div class="navbar-brand">
+        <span>DineXpress</span>
+        <span class="badge">Dashboard</span>
+      </div>
+      <div>
+        <span class="badge" data-user-badge>Guest</span>
+        <a href="index.html" class="btn btn-ghost">Home</a>
+      </div>
+    </header>
+
+    <main class="container">
+      <section>
+        <h1 class="hero-title" data-dashboard-header>Dashboard</h1>
+        <p class="hero-subtitle">
+          Track your upcoming bookings, payment status, and ETAs.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="section-title">Your bookings</h2>
+        <div class="card-list" data-bookings-list>
+          <div class="helper-text">Loading your bookings…</div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

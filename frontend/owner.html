@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DineXpress · Owner dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="owner">
+    <header class="navbar">
+      <div class="navbar-brand">
+        <span>DineXpress</span>
+        <span class="badge">Owner</span>
+      </div>
+      <div>
+        <span class="badge" data-user-badge>Guest</span>
+        <a href="index.html" class="btn btn-ghost">Home</a>
+      </div>
+    </header>
+
+    <main class="container">
+      <section>
+        <h1 class="hero-title">Owner dashboard</h1>
+        <p class="hero-subtitle">
+          Manage your restaurant tables, menu, and incoming bookings.
+        </p>
+      </section>
+
+      <section class="form-card">
+        <h2 class="section-title">Select restaurant</h2>
+        <p class="helper-text">For demo, enter the restaurant ID you own (see README seed data).</p>
+        <form id="owner-restaurant-form" class="form">
+          <div class="field">
+            <label for="owner_restaurant_id">Restaurant ID</label>
+            <input id="owner_restaurant_id" name="restaurant_id" type="number" required />
+          </div>
+          <button type="submit" class="btn btn-primary">Load data</button>
+        </form>
+      </section>
+
+      <section class="grid-2">
+        <div class="form-card">
+          <h2 class="section-title">Tables</h2>
+          <form id="owner-table-form" class="form">
+            <div class="field">
+              <label for="table_name">Name</label>
+              <input id="table_name" name="name" placeholder="T1" />
+            </div>
+            <div class="field">
+              <label for="table_capacity">Capacity</label>
+              <input id="table_capacity" name="capacity" type="number" min="1" />
+            </div>
+            <button type="submit" class="btn btn-primary">Add table</button>
+          </form>
+          <div id="owner-tables" class="card-list" style="margin-top:1rem;">
+            <div class="helper-text">Load a restaurant to see tables.</div>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <h2 class="section-title">Menu</h2>
+          <form id="owner-menu-form" class="form">
+            <div class="field">
+              <label for="menu_name">Name</label>
+              <input id="menu_name" name="name" />
+            </div>
+            <div class="field">
+              <label for="menu_price">Price</label>
+              <input id="menu_price" name="price" type="number" step="0.01" />
+            </div>
+            <div class="field">
+              <label for="menu_prep">Prep time (min)</label>
+              <input id="menu_prep" name="prep_time_minutes" type="number" />
+            </div>
+            <button type="submit" class="btn btn-primary">Add item</button>
+          </form>
+          <div id="owner-menu" class="card-list" style="margin-top:1rem;">
+            <div class="helper-text">Load a restaurant to see menu items.</div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2 class="section-title">Orders</h2>
+        <div id="owner-orders" class="card-list">
+          <div class="helper-text">Load a restaurant to see bookings.</div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

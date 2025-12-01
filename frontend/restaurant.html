@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DineXpress · Restaurant</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="restaurant">
+    <header class="navbar">
+      <div class="navbar-brand">
+        <span data-restaurant-heading>DineXpress restaurant</span>
+        <span class="badge">Menu & booking</span>
+      </div>
+      <div>
+        <span class="badge" data-user-badge>Guest</span>
+        <a href="dashboard.html" class="btn btn-ghost">Dashboard</a>
+      </div>
+    </header>
+
+    <main class="container">
+      <section>
+        <h2 class="section-title">Menu</h2>
+        <div class="card-grid" data-menu-grid>
+          <div class="helper-text">Loading menu…</div>
+        </div>
+      </section>
+
+      <section>
+        <h2 class="section-title">Book a table</h2>
+        <div class="form-card">
+          <form data-booking-form>
+            <div class="grid-2">
+              <div class="field">
+                <label for="table_id">Table ID</label>
+                <input id="table_id" name="table_id" type="number" placeholder="e.g. 1" required />
+                <p class="helper-text">For demo, you can use any existing table ID.</p>
+              </div>
+
+              <div class="field">
+                <label for="menu_item_id">Menu item ID</label>
+                <input id="menu_item_id" name="menu_item_id" type="number" placeholder="e.g. 1" required />
+              </div>
+
+              <div class="field">
+                <label for="quantity">Quantity</label>
+                <input id="quantity" name="quantity" type="number" value="1" min="1" />
+              </div>
+
+              <div class="field">
+                <label for="booking_time">Booking time</label>
+                <input id="booking_time" name="booking_time" type="datetime-local" required />
+              </div>
+            </div>
+
+            <div class="grid-2">
+              <div class="field">
+                <label for="origin">Travel origin (optional)</label>
+                <input id="origin" name="origin" placeholder="Home" />
+              </div>
+              <div class="field">
+                <label for="destination">Travel destination (optional)</label>
+                <input id="destination" name="destination" placeholder="Restaurant" />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="payment_mode">Payment mode</label>
+              <select id="payment_mode" name="payment_mode">
+                <option value="FULL">Full payment (discount eligible)</option>
+                <option value="PARTIAL">50% now, 50% later</option>
+              </select>
+            </div>
+
+            <button class="btn btn-primary" type="submit">Confirm booking</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

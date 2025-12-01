@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DineXpress · Login / Signup</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="auth">
+    <header class="navbar">
+      <div class="navbar-brand">
+        <span>DineXpress</span>
+        <span class="badge">Account</span>
+      </div>
+      <div>
+        <span class="badge" data-user-badge>Guest</span>
+        <a href="index.html" class="btn btn-ghost">Home</a>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="form-card">
+        <h1 class="section-title" data-auth-title>Welcome back</h1>
+        <p class="helper-text">Use a demo email and any password to sign up. No real payments here.</p>
+
+        <form data-auth-form class="form">
+          <div class="field" data-name-field>
+            <label for="name">Name</label>
+            <input id="name" name="name" placeholder="Alex Diner" required />
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required />
+          </div>
+
+          <div class="field">
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password" required />
+          </div>
+
+          <button class="btn btn-primary" type="submit">Continue</button>
+          <button class="btn btn-ghost" data-auth-mode-toggle type="button" style="margin-left:0.6rem;">
+            New to DineXpress? Sign up
+          </button>
+        </form>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

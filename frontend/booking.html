@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DineXpress · Booking details</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="booking">
+    <header class="navbar">
+      <div class="navbar-brand">
+        <span>DineXpress</span>
+        <span class="badge">Booking</span>
+      </div>
+      <div>
+        <span class="badge" data-user-badge>Guest</span>
+        <a href="dashboard.html" class="btn btn-ghost">Dashboard</a>
+      </div>
+    </header>
+
+    <main class="container">
+      <section>
+        <h1 class="hero-title">Your booking</h1>
+        <p class="hero-subtitle">
+          We simulate the payment callback and show live prep + travel ETAs.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="section-title">Details</h2>
+        <div data-booking-details>
+          <div class="helper-text">Loading booking…</div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
